@@ -16,9 +16,6 @@
   <a href="#-türkçe">🇹🇷 Türkçe</a>
 </p>
 
-> 🚧 This is version 1.0 — actively under development, more features and improvements are on the way.
-> 🚧 Bu, 1.0 sürümüdür — aktif olarak geliştiriliyor, yeni özellikler ve iyileştirmeler yolda.
-
 ---
 
 <br>
