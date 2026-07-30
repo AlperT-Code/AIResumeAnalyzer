@@ -1,0 +1,10 @@
+spacy
+pdfminer.six
+PyPDF2
+pymupdf
+python-docx
+customtkinter
+groq
+python-dotenv
+pytesseract
+Pillow
